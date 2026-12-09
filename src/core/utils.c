@@ -3293,11 +3293,11 @@ denemo_using_wayland (void)
 {
 #ifdef GDK_WINDOWING_WAYLAND
   GdkDisplay *display = gdk_display_get_default ();
-  g_print ("DEBUG: GDK_WINDOWING_WAYLAND defined, display type = %s\n",
-           display ? G_OBJECT_TYPE_NAME (display) : "(null)");
+  //~ g_print ("DEBUG: GDK_WINDOWING_WAYLAND defined, display type = %s\n",
+           //~ display ? G_OBJECT_TYPE_NAME (display) : "(null)");
   return display != NULL && GDK_IS_WAYLAND_DISPLAY (display);
 #else
-  g_print ("DEBUG: GDK_WINDOWING_WAYLAND NOT defined at compile time\n");
+  //~ g_print ("DEBUG: GDK_WINDOWING_WAYLAND NOT defined at compile time\n");
   return FALSE;
 #endif
 }
